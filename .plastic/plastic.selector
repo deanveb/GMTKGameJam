@@ -1,0 +1,4 @@
+repository "GMTK Game Jam/GMTK Game Jam 2025@18968058590700@cloud"
+  path "/"
+    br "/main"
+    co "/main"
