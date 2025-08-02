@@ -19,6 +19,14 @@ public class timer
     }
     public bool isCountingDown()
     {
-        return Time.time <= this.nextTime;
+        return Time.time < this.nextTime;
+    }
+    public bool HasElapsed()
+    {
+        return Time.time >= nextTime;
+    }
+    public void resetTimer()
+    {
+        this.nextTime = 0;
     }
 }
