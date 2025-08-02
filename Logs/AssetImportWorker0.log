@@ -7,7 +7,7 @@ Distro version:          #67-Ubuntu SMP PREEMPT_DYNAMIC Sun Jun 15 20:23:31 UTC 
 Kernel version:          6.8.0-64-generic
 Architecture:            x86_64
 Available memory:        7652 MB
-Date:                    2025-08-01T08:29:46Z
+Date:                    2025-08-02T09:31:04Z
 Using pre-set license
 Pro License: YES
 Selected window backend: (null) 
@@ -26,7 +26,7 @@ AssetImportWorker0
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-37077
+39483
 -job-worker-count
 5
 -background-job-worker-count
@@ -35,9 +35,9 @@ Logs/AssetImportWorker0.log
 1
 Successfully changed project path to: /home/deanv/Downloads/GMTK Game Jam
 
-(Unity:35782): Gtk-CRITICAL **: 15:29:47.116: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
+(Unity:2796): Gtk-CRITICAL **: 16:31:05.004: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
 
-(Unity:35782): Gtk-CRITICAL **: 15:29:47.117: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
+(Unity:2796): Gtk-CRITICAL **: 16:31:05.011: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
 /home/deanv/Downloads/GMTK Game Jam
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-allocator-temp-initial-block-size-main=262144"
@@ -74,12 +74,12 @@ Successfully changed project path to: /home/deanv/Downloads/GMTK Game Jam
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [124433222546752]  Target information:
+Player connection [125470991844672]  Target information:
 
-Player connection [124433222546752]  * "[IP] 192.168.10.63 [Port] 0 [Flags] 2 [Guid] 4078712176 [EditorId] 4078712176 [Version] 1048832 [Id] LinuxEditor(16,192.168.10.63) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [125470991844672]  * "[IP] 192.168.1.13 [Port] 0 [Flags] 2 [Guid] 2442150069 [EditorId] 2442150069 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.13) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [124433222546752] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [124433222546752] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [125470991844672] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [125470991844672] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -91,7 +91,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 6,89 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 1,88 ms, found 1 plugins.
 Preloading 0 native plugins for Editor in 0,00 ms.
 Initialize engine version: 6000.1.1f1 (7197418f847b)
 [Subsystems] Discovering subsystems at path /home/deanv/Unity/Hub/Editor/6000.1.1f1/Editor/Data/Resources/UnitySubsystems
@@ -110,49 +110,49 @@ L_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_ob
 _10_10_10_rev GL_ARB_viewport_array GL_ATI_blend_equation_separate GL_ATI_texture_float GL_EXT_EGL_image_storage GL_EXT_EGL_image_storage_compression GL_EXT_EGL_sync GL_EXT_abgr GL_EXT_blend_equation_separate GL_EXT_debug_label GL_EXT_demote_to_helper_invocation GL_EXT_depth_bounds_test GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_pixel_buffer_object GL_EXT_polygon_offset_clamp GL_EXT_provoking_vertex GL_EXT_semaphore GL_EXT_semaphore_fd GL_EXT_shader_framebuffer_fetch GL_EXT_shader_framebuffer_fetch_non_coherent GL_EXT_shader_integer_mix GL_EXT_shader_samples_identical GL_EXT_texture_array GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_filter_anisotropic GL_EXT_texture_integer GL_EXT_texture_sRGB GL_EXT
 _texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_snorm GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_IBM_multimode_draw_arrays GL_INTEL_blackhole_render GL_INTEL_conservative_rasterization GL_INTEL_performance_query GL_INTEL_shader_atomic_float_minmax GL_INTEL_shader_integer_functions2 GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_KHR_context_flush_control GL_KHR_debug GL_KHR_no_error GL_KHR_parallel_shader_compile GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_MESA_pack_invert GL_MESA_shader_integer_functions GL_MESA_texture_const_bandwidth GL_MESA_texture_signed_rgba GL_NV_alpha_to_coverage_dither_control GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_copy_image GL_NV_depth_clamp GL_N
 V_fragment_shader_interlock GL_NV_packed_depth_stencil GL_NV_texture_barrier GL_OES_EGL_image GL_S3_s3tc
-OPENGL LOG: Creating OpenGL 4.6 graphics device ; Context level  <OpenGL 4.5> ; Context handle 1727477856
+OPENGL LOG: Creating OpenGL 4.6 graphics device ; Context level  <OpenGL 4.5> ; Context handle -1996324672
 Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
 Initialize mono
 Mono path[0] = '/home/deanv/Unity/Hub/Editor/6000.1.1f1/Editor/Data/Managed'
 Mono path[1] = '/home/deanv/Unity/Hub/Editor/6000.1.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
 Mono config path = '/home/deanv/Unity/Hub/Editor/6000.1.1f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56782
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56796
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: /home/deanv/Unity/Hub/Editor/6000.1.1f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0,005108 seconds.
-- Loaded All Assemblies, in  1,512 seconds
+Registered in 0,003941 seconds.
+- Loaded All Assemblies, in  0,939 seconds
 Native extension for LinuxStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2,063 seconds
-Domain Reload Profiling: 3576ms
-	BeginReloadAssembly (409ms)
+- Finished resetting the current domain, in  0,830 seconds
+Domain Reload Profiling: 1769ms
+	BeginReloadAssembly (194ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (2ms)
-	RebuildCommonClasses (208ms)
-	RebuildNativeTypeToScriptingClass (48ms)
-	initialDomainReloadingComplete (238ms)
-	LoadAllAssembliesAndSetupDomain (608ms)
-		LoadAssemblies (406ms)
+	RebuildCommonClasses (101ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (145ms)
+	LoadAllAssembliesAndSetupDomain (472ms)
+		LoadAssemblies (191ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (600ms)
-			TypeCache.Refresh (596ms)
-				TypeCache.ScanAssembly (547ms)
-			BuildScriptInfoCaches (1ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (2064ms)
+		AnalyzeDomain (465ms)
+			TypeCache.Refresh (463ms)
+				TypeCache.ScanAssembly (424ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (831ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1909ms)
+		SetupLoadedEditorAssemblies (696ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (576ms)
-			SetLoadedEditorAssemblies (26ms)
-			BeforeProcessingInitializeOnLoad (402ms)
-			ProcessInitializeOnLoadAttributes (641ms)
-			ProcessInitializeOnLoadMethodAttributes (264ms)
+			InitializePlatformSupportModulesInManaged (181ms)
+			SetLoadedEditorAssemblies (17ms)
+			BeforeProcessingInitializeOnLoad (158ms)
+			ProcessInitializeOnLoadAttributes (192ms)
+			ProcessInitializeOnLoadMethodAttributes (147ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -161,57 +161,49 @@ Domain Reload Profiling: 3576ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  3,048 seconds
-Refreshing native plugins compatible for Editor in 1,79 ms, found 1 plugins.
+- Loaded All Assemblies, in  1,406 seconds
+Refreshing native plugins compatible for Editor in 1,67 ms, found 1 plugins.
 Native extension for LinuxStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  4,262 seconds
-Domain Reload Profiling: 7306ms
-	BeginReloadAssembly (368ms)
+- Finished resetting the current domain, in  2,314 seconds
+Domain Reload Profiling: 3719ms
+	BeginReloadAssembly (192ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (17ms)
+		DisableScriptedObjects (8ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (95ms)
-	RebuildCommonClasses (139ms)
-	RebuildNativeTypeToScriptingClass (25ms)
-	initialDomainReloadingComplete (149ms)
-	LoadAllAssembliesAndSetupDomain (2360ms)
-		LoadAssemblies (1291ms)
+		CreateAndSetChildDomain (64ms)
+	RebuildCommonClasses (50ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (1096ms)
+		LoadAssemblies (527ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (1224ms)
-			TypeCache.Refresh (910ms)
-				TypeCache.ScanAssembly (841ms)
-			BuildScriptInfoCaches (264ms)
-			ResolveRequiredComponents (40ms)
-	FinalizeReload (4265ms)
+		AnalyzeDomain (642ms)
+			TypeCache.Refresh (545ms)
+				TypeCache.ScanAssembly (510ms)
+			BuildScriptInfoCaches (76ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (2315ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (3634ms)
+		SetupLoadedEditorAssemblies (1900ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (10ms)
-			SetLoadedEditorAssemblies (20ms)
-			BeforeProcessingInitializeOnLoad (606ms)
-			ProcessInitializeOnLoadAttributes (2593ms)
-			ProcessInitializeOnLoadMethodAttributes (387ms)
-			AfterProcessingInitializeOnLoad (16ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (13ms)
+			BeforeProcessingInitializeOnLoad (355ms)
+			ProcessInitializeOnLoadAttributes (1081ms)
+			ProcessInitializeOnLoadMethodAttributes (432ms)
+			AfterProcessingInitializeOnLoad (14ms)
 			EditorAssembliesLoaded (1ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (20ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
 Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-AutoLocale: current locale expects 'C' but got 'vi_VN'Launched and connected shader compiler UnityShaderCompiler after 0.08 seconds
-Refreshing native plugins compatible for Editor in 3.35 ms, found 1 plugins.
+AutoLocale: current locale expects 'C' but got 'vi_VN'Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Refreshing native plugins compatible for Editor in 1.66 ms, found 1 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 232 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6605 unused Assets / (4.3 MB). Loaded Objects now: 7331.
-Memory consumption went from 163.3 MB to 159.0 MB.
-Total: 46.188845 ms (FindLiveObjects: 1.502103 ms CreateObjectMapping: 1.475220 ms MarkObjects: 26.612552 ms  DeleteObjects: 16.591953 ms)
-
-========================================================================
-Received Import Request.
-  Time since last request: 10909.147240 seconds.
-  path: Assets/Scripts/Mechanic/PlayerController.cs
-  artifactKey: Guid(42817b1abda7ac741bc335cbda3e81c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Mechanic/PlayerController.cs using Guid(42817b1abda7ac741bc335cbda3e81c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ee514b0ac95ce22d3f15e587d83520e1') in 0.036185205 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+Unloading 6606 unused Assets / (7.2 MB). Loaded Objects now: 7332.
+Memory consumption went from 163.5 MB to 156.2 MB.
+Total: 29.219196 ms (FindLiveObjects: 1.397057 ms CreateObjectMapping: 1.345837 ms MarkObjects: 16.710521 ms  DeleteObjects: 9.762150 ms)
 
